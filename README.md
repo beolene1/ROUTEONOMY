@@ -9,6 +9,11 @@
 > **Pleos Connect의 Vehicle, FusedLocation, TextToSpeech를 핵심 기능에 사용합니다.**
 > 기어 상태에 맞춰 화면을 바꾸고, 차량 위치와 근접 알림으로 지역 진입과 도착을 판정합니다. 브리핑은 차량에서 한국어 음성으로 읽어 줍니다. [Pleos SDK 활용 자세히 보기](#pleos-sdk-활용)
 
+<p align="center">
+  <img src="docs/images/demo-drive.gif" alt="서울역에서 기흥역까지 주행하며 지역에 맞춰 경제 브리핑 주제가 바뀌고, 도착 후 퀴즈를 푸는 시연" width="100%">
+  <br><sub>서울역 → 판교 → 기흥역 주행과 도착 후 퀴즈 (타임랩스) · <a href="docs/demo-drive.mp4">전체 시연 영상 (주행 8배속, 2분)</a></sub>
+</p>
+
 ## 서울역에서 기흥역까지
 
 *2026년 11월 15일 Pleos Connect 에뮬레이터에서 캡처한 화면입니다.*
